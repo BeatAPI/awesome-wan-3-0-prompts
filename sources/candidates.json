@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "model": "Wan 3.0",
+  "releaseStatus": "preview-unconfirmed",
+  "updatedAt": "2026-08-05",
+  "candidates": [
+    {
+      "slug": "qinglong-native-30s-preview",
+      "sourceUrl": "https://x.com/bdsqlsz/status/2084627424311116006",
+      "authorHandle": "@bdsqlsz",
+      "sourceClass": "creator-preview-claim",
+      "promptVisibility": "missing",
+      "modelEvidenceStatus": "unverified",
+      "outputStatus": "candidate-unverified",
+      "notes": "High-exposure preview post claiming Wan 3.0 and native 1080P 30-second output. No complete prompt or official model link in the post."
+    },
+    {
+      "slug": "topview-wan3-seedance25-comparison",
+      "sourceUrl": "https://x.com/TopviewAIJP/status/2084540980561363115",
+      "authorHandle": "@TopviewAIJP",
+      "sourceClass": "platform-comparison-claim",
+      "promptVisibility": "claimed-same-prompt-not-shown",
+      "modelEvidenceStatus": "partner-claim-unverified",
+      "outputStatus": "candidate-unverified",
+      "notes": "Wan 3.0 versus Seedance 2.5 comparison from a platform account that says Wan 3.0 integration is planned. Full prompt is not visible in the post."
+    },
+    {
+      "slug": "oprelia-3d-realism-fight-test",
+      "sourceUrl": "https://x.com/OpreliaAI/status/2084771795056333038",
+      "promptSourceUrl": "https://x.com/OpreliaAI/status/2084771796910211529",
+      "authorHandle": "@OpreliaAI",
+      "sourceClass": "independent-test-claim",
+      "promptVisibility": "same-author-thread",
+      "modelEvidenceStatus": "creator-claim-unverified",
+      "outputStatus": "candidate-unverified",
+      "notes": "A 17-second 3D realism fight test with prompt text linked in the author's reply. Needs official model evidence and prompt-output mapping review."
+    },
+    {
+      "slug": "furkan-coming-soon-demo-repost",
+      "sourceUrl": "https://x.com/FurkanGozukara/status/2084741391012286807",
+      "authorHandle": "@FurkanGozukara",
+      "sourceClass": "preview-demo-repost",
+      "promptVisibility": "missing",
+      "modelEvidenceStatus": "unverified",
+      "outputStatus": "candidate-unverified",
+      "notes": "Secondary post describing Wan 3.0 as coming soon with 1080P, 30-second, and audio claims. Treat as discovery only, not official specification evidence."
+    }
+  ]
+}

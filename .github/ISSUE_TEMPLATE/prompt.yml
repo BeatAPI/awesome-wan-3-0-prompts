@@ -1,0 +1,78 @@
+name: Submit a Wan 3.0 prompt candidate
+description: Propose a prompt, output video, and original evidence for review.
+title: "Prompt candidate: "
+labels:
+  - prompt-candidate
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Wan 3.0 is currently treated as a preview. Please separate creator claims from official evidence.
+  - type: input
+    id: source_url
+    attributes:
+      label: Original source URL
+      description: Link to the original creator or official post, not a repost.
+      placeholder: https://x.com/creator/status/...
+    validations:
+      required: true
+  - type: input
+    id: prompt_url
+    attributes:
+      label: Prompt source URL
+      description: Link to the complete prompt in the same post or author thread.
+      placeholder: https://x.com/creator/status/...
+    validations:
+      required: true
+  - type: input
+    id: model_evidence_url
+    attributes:
+      label: Wan 3.0 model evidence URL
+      description: Show where the model identity is established.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Complete prompt
+      description: Paste the full reusable prompt and preserve its original language.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: output_url
+    attributes:
+      label: Public output video URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Generation mode
+      options:
+        - text-to-video
+        - image-to-video
+        - reference-to-video
+        - video-to-video
+        - multimodal
+        - unknown
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Attribution and media rights
+      description: State who owns the prompt/video and whether BeatAPI may mirror the media.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I separated official facts from creator or platform claims.
+          required: true
+        - label: I linked the original source and did not remove attribution.
+          required: true
