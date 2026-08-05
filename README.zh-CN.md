@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.webp" alt="BeatAPI Wan 3.0 Prompt 画廊" width="100%" />
+</p>
+
 # Awesome Wan 3.0 Prompts
 
 由 [BeatAPI](https://beatapi.io) 维护的 Wan 3.0 视频 Prompt、对应输出与创作者来源研究仓库。

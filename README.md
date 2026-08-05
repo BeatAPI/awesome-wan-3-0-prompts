@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.webp" alt="Wan 3.0 Prompt Gallery by BeatAPI" width="100%" />
+</p>
+
 # Awesome Wan 3.0 Prompts
 
 A source-transparent research repository for Wan 3.0 video prompts, matching
@@ -66,10 +70,12 @@ the candidate ledger instead of the verified gallery.
 ## Repository layout
 
 ```text
+assets/readme-hero.webp  repository cover
 prompts/                 accepted prompt entries, added after verification
 schema/prompt.schema.json
 sources/candidates.json  unverified leads for research
 .github/ISSUE_TEMPLATE/  structured contribution form
+scripts/validate.mjs     catalog and evidence-ledger checks
 ```
 
 ## Evidence boundary
