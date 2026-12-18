@@ -5,6 +5,7 @@
   "type": "object",
   "required": [
     "slug",
+    "modelVariant",
     "title",
     "description",
     "category",
@@ -26,6 +27,9 @@
     "slug": {
       "type": "string",
       "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "modelVariant": {
+      "enum": ["wan-3.0", "wan-3.0-prime"]
     },
     "title": {
       "type": "object",
@@ -90,12 +94,24 @@
       "items": { "type": "string", "format": "uri" }
     },
     "prompt": { "type": "string", "minLength": 80 },
+    "notes": {
+      "type": "object",
+      "required": ["en", "zh"],
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "zh": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
     "media": {
       "type": "object",
-      "required": ["video", "thumbnail"],
+      "required": ["video", "thumbnail", "localPreview"],
       "properties": {
         "video": { "type": "string", "format": "uri" },
         "thumbnail": { "type": "string", "format": "uri" },
+        "localPreview": { "type": "string", "minLength": 1 },
+        "referenceImage": { "type": "string", "format": "uri" },
+        "localReferencePreview": { "type": "string", "minLength": 1 },
         "videoSha256": {
           "type": "string",
           "pattern": "^[a-f0-9]{64}$"

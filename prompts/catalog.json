@@ -1,6 +1,261 @@
 {
   "version": 1,
   "model": "Wan 3.0",
-  "releaseStatus": "preview-unconfirmed",
-  "prompts": []
+  "models": ["wan-3.0", "wan-3.0-prime"],
+  "releaseStatus": "live",
+  "updatedAt": "2026-12-18",
+  "prompts": [
+    {
+      "slug": "five-shot-mountain-story",
+      "modelVariant": "wan-3.0",
+      "title": {
+        "en": "Five-shot mountain story",
+        "zh": "五镜头山地惊险叙事"
+      },
+      "description": {
+        "en": "A 30-second five-beat survival thriller sequence following a woman in a red winter jacket escaping a damaged snow-mountain cable car as an avalanche sweeps the valley.",
+        "zh": "30 秒五镜头雪山索道求生叙事：红衣女子在落石与暴风雪中沿安全索逃向山站，身后山谷爆发雪崩。"
+      },
+      "category": "Cinematic Stories",
+      "mode": "text-to-video",
+      "duration": "30s",
+      "aspectRatio": "16:9",
+      "ingredients": [
+        "Five timed 6-second shot beats (0-30s)",
+        "Consistent red winter jacket subject anchor",
+        "Escalating snowstorm and rockslide physics",
+        "Wide avalanche reveal finale"
+      ],
+      "source": {
+        "kind": "x",
+        "name": "@chatgptpaglu",
+        "url": "https://x.com/chatgptpaglu/status/2094710054675157354"
+      },
+      "outputStatus": "source-verified",
+      "promptVisibility": "same-post",
+      "promptSourceUrls": [
+        "https://x.com/chatgptpaglu/status/2094710054675157354",
+        "https://beatapi.io/wan-3-0-api"
+      ],
+      "modelEvidenceUrls": [
+        "https://beatapi.io/wan-3-0-api",
+        "https://docs.beatapi.io/api-reference/video-api/wan-3-0"
+      ],
+      "prompt": "Shot 1 | 0–6 sec \nPhotorealistic cinematic survival thriller. A young woman in a red winter jacket rides a small cable car above breathtaking snow-covered mountains at golden hour. Suddenly, a rockslide crashes into the cable, violently swinging the cabin before it stops. Realistic physics, dramatic camera movement, Hollywood cinematography.\nShot 2 | 6–12 sec \nThe same woman inside the stranded cable car, breathing heavily as she tries the emergency radio, but there is no response. She looks through the window toward a distant mountain station. A dark snowstorm approaches behind the peaks. Photorealistic, tense, cinematic lighting.\nShot 3 | 12–18 sec\nThe same woman opens the emergency roof hatch and carefully climbs onto the safety cable, moving toward the mountain station. Strong winds shake her body and blowing snow reduces visibility. Vast snowy mountains below, beautiful golden light fading into the storm. Realistic survival thriller.\nShot 4 | 18–24 sec\nThe woman moves desperately along the cable when another rockslide strikes the mountain. The cable begins tearing apart behind her. She looks back in panic and accelerates toward the station. Heavy snow, violent wind, realistic physics, intense cinematic camera movement.\nShot 5 | 24–30 sec \nThe woman reaches the station platform and jumps onto solid ground just as the damaged cable collapses behind her. She falls to her knees, exhausted, then turns toward the mountains as a massive avalanche sweeps across the valley. Epic wide shot, breathtaking snowy landscape, photorealistic Hollywood survival thriller.",
+      "notes": {
+        "en": "Published on BeatAPI's live Wan 3.0 model page. Timed shot cues help pace a 30-second continuous prompt, though exact cut timing still varies across runs.",
+        "zh": "同步展示于 BeatAPI Wan 3.0 正式模型页。按秒分段提示有助于组织 30 秒叙事节奏，实际切镜点仍需按成片复核。"
+      },
+      "media": {
+        "video": "https://cdn.beatapi.io/model-pages/078db5fad159f6f67e984b18bd046fe587e84a99b68901510cf1f8aad36d0103.webm",
+        "thumbnail": "https://cdn.beatapi.io/model-pages/7ad3a4d4a45c1f9262e88525a6fc43b5908a47fa3e6317ae61f666566aa8dde2.webp",
+        "localPreview": "./assets/previews/five-shot-mountain-story.webp",
+        "videoSha256": "078db5fad159f6f67e984b18bd046fe587e84a99b68901510cf1f8aad36d0103"
+      },
+      "reviewedAt": "2026-12-18",
+      "rightsStatus": "Creator @chatgptpaglu retains original rights; verified media mirrored for BeatAPI Wan 3.0 showcase reference."
+    },
+    {
+      "slug": "knight-battle-above-cloud-sea",
+      "modelVariant": "wan-3.0-prime",
+      "title": {
+        "en": "Knight battle above the cloud sea",
+        "zh": "云海上空的骑士战斗"
+      },
+      "description": {
+        "en": "High-velocity 30-second anime action sequence featuring a white-armored knight fighting thirty rival warriors across shattered floating marble temple ruins at dusk.",
+        "zh": "30 秒高燃动画动作长镜头：浅金发白甲骑士在黄昏云海上空的破碎大理石神殿间独战三十名敌方骑士。"
+      },
+      "category": "Action & Anime",
+      "mode": "text-to-video",
+      "duration": "30s",
+      "aspectRatio": "16:9",
+      "ingredients": [
+        "Single-take high-speed anime choreography",
+        "Floating marble temple fragments above cloud sea",
+        "Dynamic shoulder-chained orbital camera & whip-pans",
+        "Upward rain, aurora ribbons, and glowing debris particles"
+      ],
+      "source": {
+        "kind": "official",
+        "name": "BeatAPI Wan 3.0 Prime Showcase",
+        "url": "https://beatapi.io/wan-3-0-prime-api"
+      },
+      "outputStatus": "official-example",
+      "promptVisibility": "official-page",
+      "promptSourceUrls": [
+        "https://beatapi.io/wan-3-0-prime-api"
+      ],
+      "modelEvidenceUrls": [
+        "https://beatapi.io/wan-3-0-prime-api",
+        "https://docs.beatapi.io/api-reference/video-api/wan-3-0-prime"
+      ],
+      "prompt": "Ultra-high-velocity anime action sequence, masterpiece quality. A tall woman knight with short pale-gold hair and calm luminous eyes, wearing weightless white-and-silver plate armor with a long drifting translucent cape, wielding a single ethereal longsword of pure white light. She fights alone against thirty enemy knights of a rival order — real warriors in charcoal-grey lacquered plate with crimson underlayers, tattered war-banners on their backs, bare faces and half-visors, armed with spears, twin curved blades, banner-polearms, greatswords, warhammers and lightning lances. They fight in disciplined formations, shouting orders and flanking her across a chain of shattered marble temple fragments floating high above an endless sea of clouds at dusk. She never stops moving — sprinting, sliding, vaulting, wall-running, leaping between islands, defeating each knight in one or two strikes without breaking stride, armor shearing, sparks bursting, banners cut, bodies falling away into the clouds behind her. Rain falls upward in the wind, aurora ribbons shimmer overhead, wet marble glows, volumetric god rays cut through the cloud sea. Relentless forward momentum, elegant lethal choreography, dynamic orbital camera chained to her shoulder, whip-pans, speed lines, energy waves, radiant sparks on every clash, marble debris and glowing dust drifting in slow arcs, dramatic close-ups on her calm luminous eyes and on the fear in theirs, cinematic lighting, anime movie quality, highly detailed backgrounds, ultra smooth fluid animation, breathtaking final attack",
+      "notes": {
+        "en": "Text-to-video 30-second Wan 3.0 Prime showcase featured on BeatAPI's live model page. Demonstrates dense action choreography and continuous forward camera momentum.",
+        "zh": "BeatAPI Wan 3.0 Prime 正式页收录的 30 秒文生视频案例，展示高密度动作编排与持续推进的环绕运镜。"
+      },
+      "media": {
+        "video": "https://cdn.beatapi.io/model-pages/528453c13026676394e56a65b99c552c8161943b0eac1cee9d7ed39aa2ce23d3.webm",
+        "thumbnail": "https://cdn.beatapi.io/model-pages/f71d2923031b403d4b951c2ea0c8dd2131ef5d341b317ac950a335dc4df212bb.webp",
+        "localPreview": "./assets/previews/knight-battle-above-cloud-sea.webp",
+        "videoSha256": "528453c13026676394e56a65b99c552c8161943b0eac1cee9d7ed39aa2ce23d3"
+      },
+      "reviewedAt": "2026-12-18",
+      "rightsStatus": "Verified public model showcase example hosted on BeatAPI CDN for Wan 3.0 Prime documentation."
+    },
+    {
+      "slug": "fashion-sunlit-white-wall",
+      "modelVariant": "wan-3.0-prime",
+      "title": {
+        "en": "Fashion performance against a sunlit white wall",
+        "zh": "白墙与阳光中的服装动态展示"
+      },
+      "description": {
+        "en": "Six-beat image-to-video editorial fashion sequence animating an opening portrait in a linen white dress before sculptural curved architecture under harsh midday sun.",
+        "zh": "6 段式图生视频时尚影像：从白裙静态首帧出发，在烈日与弧形白色建筑前依次完成抬眸、撩发、转身、行进与定格动作。"
+      },
+      "category": "Fashion & Editorial",
+      "mode": "image-to-video",
+      "duration": "15s",
+      "aspectRatio": "16:9",
+      "ingredients": [
+        "Opening frame portrait image input",
+        "Six choreographed micro-beats (chin lift to overhead arms)",
+        "50mm editorial fashion lens & harsh midday sunlight",
+        "Natural linen dress & wind physics"
+      ],
+      "source": {
+        "kind": "official",
+        "name": "BeatAPI Wan 3.0 Prime Showcase",
+        "url": "https://beatapi.io/wan-3-0-prime-api"
+      },
+      "outputStatus": "official-example",
+      "promptVisibility": "official-page",
+      "promptSourceUrls": [
+        "https://beatapi.io/wan-3-0-prime-api"
+      ],
+      "modelEvidenceUrls": [
+        "https://beatapi.io/wan-3-0-prime-api",
+        "https://docs.beatapi.io/api-reference/video-api/wan-3-0-prime"
+      ],
+      "prompt": "Clip 1 — the chin lift\n\nShe slowly lifts her chin and turns her head a few degrees to the left, holding a cool unsmiling gaze past the camera; wind lifts her hair across her shoulder. Camera holds locked off, low angle. Harsh midday sun, deep blue sky, editorial fashion film, 50mm lens.\n\nClip 2 — hand to hair\n\nShe raises one hand slowly and pushes her hair back from her face, holding the pose for a beat before letting the hand fall. Camera pushes in almost imperceptibly. Linen dress rippling in the breeze, hard shadow on the white wall.\n\nClip 3 — the pivot\n\nShe shifts her weight onto one hip and angles her torso slightly away from camera, one shoulder dropping, gaze staying on the lens. Camera tilts up along the wall's curve. Strong directional sunlight, high contrast.\n\nClip 4 — walk into frame\n\nShe takes three slow deliberate steps forward toward camera, dress hem swinging with each stride, expression unchanged and direct. Camera holds low and static as she grows in frame. Sculptural white architecture behind her.\n\nClip 5 — turn away\n\nShe turns her back to camera in one smooth motion, hair sweeping across her shoulders, then stops with her face in profile against the white wall. Slow lateral dolly right into the negative space. Shadow of her body sharp on the stucco.\n\nClip 6 — arms\n\nShe lifts both arms slowly overhead and lets them rest against the curved wall behind her, chin tilted upward toward the sky. Camera arcs slightly around her at low angle. Wind moving the linen, blown-out highlights.",
+      "notes": {
+        "en": "Image-to-video example using one opening frame in the `images` array. Focuses the prompt on gesture progression, fabric movement, and camera beats rather than re-describing the static scene.",
+        "zh": "图生视频案例：通过 `images` 传入单张首帧图，提示词聚焦于动作衔接、衣料风动与机位节奏，而非重复描述静态画面。"
+      },
+      "media": {
+        "video": "https://cdn.beatapi.io/model-pages/9b41fd9c0952359b4ad3fa2d62b64f8a869aa368819811d8794c4a93bb7256be.webm",
+        "thumbnail": "https://cdn.beatapi.io/model-pages/822d47914a7b94e78bbdcf74bd801ef77c92bf9e832cfff601bf09335c5d9822.webp",
+        "localPreview": "./assets/previews/fashion-sunlit-white-wall.webp",
+        "referenceImage": "https://cdn.beatapi.io/model-pages/f9152321fa568e6a18e6d4e1ce4a072ae2c68ee97bcafa4c28eb9cd44ab72cfc.webp",
+        "localReferencePreview": "./assets/previews/fashion-sunlit-white-wall-ref.webp",
+        "videoSha256": "9b41fd9c0952359b4ad3fa2d62b64f8a869aa368819811d8794c4a93bb7256be"
+      },
+      "reviewedAt": "2026-12-18",
+      "rightsStatus": "Verified public model showcase example hosted on BeatAPI CDN for Wan 3.0 Prime documentation."
+    },
+    {
+      "slug": "harbor-portrait-walk",
+      "modelVariant": "wan-3.0-prime",
+      "title": {
+        "en": "A portrait moves into a harbor walk",
+        "zh": "从人物特写到海港漫步"
+      },
+      "description": {
+        "en": "Six-beat 15-second image-to-video lifestyle vignette transitioning from a handheld close-up smile with an earbud to a wide golden-hour pull-back on a sunlit fishing pier.",
+        "zh": "15 秒 6 段式生活短片：从手持近景微笑戴耳机切入，自然过渡到海风吹拂的渔港漫步、原地转圈与落日水边静坐远景。"
+      },
+      "category": "Character & Lifestyle",
+      "mode": "image-to-video",
+      "duration": "15s",
+      "aspectRatio": "16:9",
+      "ingredients": [
+        "Opening harbor portrait image input",
+        "Six-beat emotional progression (close-up to wide harbor reveal)",
+        "35mm film grain, handheld micro-shake & steadicam tracking",
+        "Golden late-afternoon coastal lighting"
+      ],
+      "source": {
+        "kind": "official",
+        "name": "BeatAPI Wan 3.0 Prime Showcase",
+        "url": "https://beatapi.io/wan-3-0-prime-api"
+      },
+      "outputStatus": "official-example",
+      "promptVisibility": "official-page",
+      "promptSourceUrls": [
+        "https://beatapi.io/wan-3-0-prime-api"
+      ],
+      "modelEvidenceUrls": [
+        "https://beatapi.io/wan-3-0-prime-api",
+        "https://docs.beatapi.io/api-reference/video-api/wan-3-0-prime"
+      ],
+      "prompt": "Clip 1 — the smile break\n\nThe girl breaks into a wide natural smile and laughs, tilting her head slightly toward the camera; loose strands of hair drift across her face in the sea breeze. Slow push-in, handheld micro-shake. Bright midday sun, cinematic film grain, 35mm lens, shallow depth of field.\n\nClip 2 — earbud in, music hits\n\nShe slips the earbud into her ear, closes her eyes for a beat, then grins as the music starts and nods gently to the rhythm. Camera holds steady, slight parallax drift right. Wind moving her hair, harbor bokeh in background.\n\nClip 3 — turn to the sea\n\nShe turns away from camera to face the ocean, hair swinging with the motion, then glances back over her shoulder with a playful expression. Camera arcs slowly around her at eye level. Sunlight flaring off the water.\n\nClip 4 — walking the pier\n\nWide shot: she walks along the harbor edge with light bouncy steps, arms swinging, shirt and tie fluttering in the wind. Camera tracks laterally alongside her, steadicam smooth. Fishing boats and bicycles sliding past in the background.\n\nClip 5 — spin\n\nShe spreads her arms and spins once in place, laughing, hair flying outward; the ocean sparkles behind her. Camera orbits counter to her spin, slight low angle against blue sky.\n\nClip 6 — quiet ending\n\nShe sits on the concrete edge, legs dangling, looking out at the water with a soft contented smile, one earbud still in. Slow pull-back to a wide shot revealing the whole harbor. Golden late-afternoon light, gentle wave motion.",
+      "notes": {
+        "en": "Demonstrates how one starting portrait can expand into a multi-beat spatial story (close-up → lateral pier tracking → wide harbor pull-back) inside a single 15-second Wan 3.0 Prime run.",
+        "zh": "展示单张海港人像首帧如何在一次 15 秒 Wan 3.0 Prime 生成中自然拓展为“近景特写 → 码头跟拍 → 海港远景拉远”的完整叙事。"
+      },
+      "media": {
+        "video": "https://cdn.beatapi.io/model-pages/361f086ca7a5739d88c18a9027e105423d6c7adbc149ddcb7c735ada31bbc7b5.webm",
+        "thumbnail": "https://cdn.beatapi.io/model-pages/1b473585d2e850c29e0958178f09e94d9b818089be69768742c1d6c68dfc08ff.webp",
+        "localPreview": "./assets/previews/harbor-portrait-walk.webp",
+        "referenceImage": "https://cdn.beatapi.io/model-pages/7645c22ddf678bb461851eb0fcf6b7238253021591f15c6b52f1295b872c6858.webp",
+        "localReferencePreview": "./assets/previews/harbor-portrait-walk-ref.webp",
+        "videoSha256": "361f086ca7a5739d88c18a9027e105423d6c7adbc149ddcb7c735ada31bbc7b5"
+      },
+      "reviewedAt": "2026-12-18",
+      "rightsStatus": "Verified public model showcase example hosted on BeatAPI CDN for Wan 3.0 Prime documentation."
+    },
+    {
+      "slug": "sky-courier-glowing-canyon",
+      "modelVariant": "wan-3.0-prime",
+      "title": {
+        "en": "Sky courier above a glowing canyon",
+        "zh": "发光峡谷上方的空中信使"
+      },
+      "description": {
+        "en": "Reference-driven 20-second sci-fi action sequence tracking silver-haired courier Nova sprinting across a maglev train roof above a bioluminescent canyon at night.",
+        "zh": "20 秒参考引导科幻动作镜头：银发空中信使 Nova 沿着夜间发光峡谷上方的磁悬浮列车车顶疾驰，躲避无人机并迎来金色灯笼无人机升空。"
+      },
+      "category": "Reference-Guided Action",
+      "mode": "reference-to-video",
+      "duration": "20s",
+      "aspectRatio": "16:9",
+      "ingredients": [
+        "Character identity reference (silver braids, amber visor, cobalt jacket, orange scarf)",
+        "Timed 5-second action beats across moving train roof",
+        "Low tracking shot → 3/4 orbit → backward canyon travel → crane reveal",
+        "Explicit negative constraints (no duplicated character, no captions/logos)"
+      ],
+      "source": {
+        "kind": "official",
+        "name": "BeatAPI Wan 3.0 Prime Showcase",
+        "url": "https://beatapi.io/wan-3-0-prime-api"
+      },
+      "outputStatus": "official-example",
+      "promptVisibility": "official-page",
+      "promptSourceUrls": [
+        "https://beatapi.io/wan-3-0-prime-api"
+      ],
+      "modelEvidenceUrls": [
+        "https://beatapi.io/wan-3-0-prime-api",
+        "https://docs.beatapi.io/api-reference/video-api/wan-3-0-prime"
+      ],
+      "prompt": "Create one seamless 30-second cinematic action sequence using the exact sky courier from Image 1. Preserve her identity and appearance throughout: short silver braids, translucent amber visor, cobalt flight jacket with the white comet patch, burnt orange scarf, black utility trousers, facial features, body proportions, and clothing details. Use the athletic full-body choreography, grounded movement, and left-to-right tracking-camera language from Video 1 as motion reference, then naturally extend the performance into a complete story. 0-5 seconds: a low tracking shot races beside Nova as she sprints across the roof of a maglev train flying above a vast bioluminescent canyon at night; match the rhythm and physicality of Video 1, with strong wind pulling her scarf and jacket. 5-10 seconds: the camera rises into a fast three-quarter orbit as she clears the gap between two train cars, lands with believable weight, and keeps running while blue light streaks across her visor. 10-15 seconds: three small pursuit drones sweep in behind her; she ducks beneath one, pivots around another, and slides under a glowing overhead signal as sparks scatter across the roof. 15-20 seconds: without cutting, the camera swings in front of her and travels backward as the train enters a narrow crystalline canyon; luminous rock walls rush past, reflections moving naturally over her face and clothing. 20-25 seconds: she reaches the lead car, turns, and drops to one knee as the spoken line from Audio 1 plays clearly in the original voice; preserve the supplied voice, timing, and emotion while the train, wind, and distant mechanical ambience remain underneath it. 25-30 seconds: on the final words, Nova looks upward and hundreds of warm golden lantern drones ignite in waves across the sky; the camera cranes rapidly away to reveal the entire train crossing the glowing canyon, ending on a majestic wide shot with Nova still clearly recognizable at the center. Continuous spatial continuity, fluid cinematic camera movement, physically plausible motion, consistent character identity, rich cobalt-and-amber color contrast, detailed wind interaction, synchronized production sound, train hum, rushing air, drone passes, subtle rising orchestral score, no duplicated character, no morphing, no wardrobe changes, no captions, no logos, no text.",
+      "notes": {
+        "en": "Rendered at 20s / 720p (16:9). Note on BeatAPI public gateway contract: `images` cannot be combined with `reference_videos` or `reference_audios` in the same request—choose either the image-reference route (up to 10 images) or the video/audio-reference route (up to 5 videos + 5 audios).",
+        "zh": "该参考案例成片为 20 秒 / 720p（16:9）。注意 BeatAPI 公开网关契约规则：同一次请求中 `images` 与 `reference_videos`/`reference_audios` 互斥——请按场景选择纯图片参考路线（最多 10 张）或纯视频/音频参考路线（最多各 5 段）。"
+      },
+      "media": {
+        "video": "https://cdn.beatapi.io/prompt-gallery/wan-3-0/sky-courier/video-316774fa3f00.webm",
+        "thumbnail": "https://cdn.beatapi.io/prompt-gallery/wan-3-0/sky-courier/poster-b0ffa3eaf891.webp",
+        "localPreview": "./assets/previews/sky-courier-glowing-canyon.webp",
+        "referenceImage": "https://cdn.beatapi.io/prompt-gallery/wan-3-0/sky-courier/ref-0432712cff1b.webp",
+        "localReferencePreview": "./assets/previews/sky-courier-glowing-canyon-ref.webp",
+        "videoSha256": "316774fa3f00570d5e435bbe6d8b4f53f421d0e06c7be6f65b555efb2af9d66b"
+      },
+      "reviewedAt": "2026-12-18",
+      "rightsStatus": "Verified public model showcase example hosted on BeatAPI CDN for Wan 3.0 Prime documentation."
+    }
+  ]
 }

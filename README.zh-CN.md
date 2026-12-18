@@ -1,77 +1,95 @@
 <p align="center">
-  <img src="./assets/readme-hero.webp" alt="BeatAPI Wan 3.0 Prompt 画廊" width="100%" />
+  <a href="https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts">
+    <img src="./assets/readme-hero.webp" alt="Wan 3.0 与 Wan 3.0 Prime 提示词画廊 — BeatAPI" width="100%" />
+  </a>
 </p>
 
 # Awesome Wan 3.0 Prompts
 
-由 [BeatAPI](https://beatapi.io) 维护的 Wan 3.0 视频 Prompt、对应输出与创作者来源研究仓库。
+精选 **Wan 3.0**（`wan-3.0`）与 **Wan 3.0 Prime**（`wan-3.0-prime`）已核验视频提示词与真实成片画廊，涵盖 2–30 秒多镜头叙事、动作动画、首帧图生视频与参考素材引导，由 [BeatAPI](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) 持续维护。
 
-**[English](./README.md)** ·
-**[提交候选案例](https://github.com/BeatAPI/awesome-wan-3-0-prompts/issues/new?template=prompt.yml)**
+**[使用 Wan 3.0 API](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[使用 Wan 3.0 Prime API](https://beatapi.io/zh/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[API 文档](https://docs.beatapi.io/api-reference/video-api/wan-3-0)** · **[English](./README.md)** · **[提交案例](https://github.com/BeatAPI/awesome-wan-3-0-prompts/issues/new?template=prompt.yml)**
 
-> [!IMPORTANT]
-> 本仓库目前将 Wan 3.0 视为预览阶段模型。截至 2026 年 8 月 5 日，Wan 官方
-> GitHub 组织与阿里云模型目录尚未公开 Wan 3.0 仓库或模型 ID。时长、分辨率、
-> 音频、价格和是否开放权重等信息，在官方来源确认前均标记为未核验。
+[已核验画廊](#已核验视频提示词画廊) · [API 快速接入](#beatapi-wan-30-与-wan-30-prime-api-快速接入) · [收录标准](#收录标准与证据边界)
 
-## 为什么现在建立仓库
+## 已核验视频提示词画廊
 
-X 上已经出现 Wan 3.0 Demo，但大多数帖子都在重复传播少数视频，缺少完整 Prompt
-或官方模型证据。我们先建立稳定的公开入口和证据规范，再持续补充可核验案例。
+以下 **5 条**案例均附完整原始 Prompt、BeatAPI CDN 永久托管成片（WebM）及起始参考图（如适用），点击卡片查看详情页与参数说明：
 
-最终只发布能够审计的组合：
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./prompts/cases/five-shot-mountain-story.md"><img src="./assets/previews/five-shot-mountain-story.webp" alt="五镜头山地惊险叙事" width="100%" /></a><br />
+      <strong><a href="./prompts/cases/five-shot-mountain-story.md">五镜头山地惊险叙事</a></strong><br />
+      <a href="./prompts/cases/five-shot-mountain-story.md">查看完整 Prompt</a> · <a href="https://cdn.beatapi.io/model-pages/078db5fad159f6f67e984b18bd046fe587e84a99b68901510cf1f8aad36d0103.webm">播放视频</a><br />
+      <sub>Wan 3.0 · 文生视频 · 30s</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./prompts/cases/knight-battle-above-cloud-sea.md"><img src="./assets/previews/knight-battle-above-cloud-sea.webp" alt="云海上空的骑士战斗" width="100%" /></a><br />
+      <strong><a href="./prompts/cases/knight-battle-above-cloud-sea.md">云海上空的骑士战斗</a></strong><br />
+      <a href="./prompts/cases/knight-battle-above-cloud-sea.md">查看完整 Prompt</a> · <a href="https://cdn.beatapi.io/model-pages/528453c13026676394e56a65b99c552c8161943b0eac1cee9d7ed39aa2ce23d3.webm">播放视频</a><br />
+      <sub>Wan 3.0 Prime · 文生视频 · 30s</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./prompts/cases/fashion-sunlit-white-wall.md"><img src="./assets/previews/fashion-sunlit-white-wall.webp" alt="白墙与阳光中的服装动态展示" width="100%" /></a><br />
+      <strong><a href="./prompts/cases/fashion-sunlit-white-wall.md">白墙与阳光中的服装动态展示</a></strong><br />
+      <a href="./prompts/cases/fashion-sunlit-white-wall.md">查看完整 Prompt</a> · <a href="https://cdn.beatapi.io/model-pages/9b41fd9c0952359b4ad3fa2d62b64f8a869aa368819811d8794c4a93bb7256be.webm">播放视频</a><br />
+      <sub>Wan 3.0 Prime · 图生视频 · 15s</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./prompts/cases/harbor-portrait-walk.md"><img src="./assets/previews/harbor-portrait-walk.webp" alt="从人物特写到海港漫步" width="100%" /></a><br />
+      <strong><a href="./prompts/cases/harbor-portrait-walk.md">从人物特写到海港漫步</a></strong><br />
+      <a href="./prompts/cases/harbor-portrait-walk.md">查看完整 Prompt</a> · <a href="https://cdn.beatapi.io/model-pages/361f086ca7a5739d88c18a9027e105423d6c7adbc149ddcb7c735ada31bbc7b5.webm">播放视频</a><br />
+      <sub>Wan 3.0 Prime · 图生视频 · 15s</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./prompts/cases/sky-courier-glowing-canyon.md"><img src="./assets/previews/sky-courier-glowing-canyon.webp" alt="发光峡谷上方的空中信使" width="100%" /></a><br />
+      <strong><a href="./prompts/cases/sky-courier-glowing-canyon.md">发光峡谷上方的空中信使</a></strong><br />
+      <a href="./prompts/cases/sky-courier-glowing-canyon.md">查看完整 Prompt</a> · <a href="https://cdn.beatapi.io/prompt-gallery/wan-3-0/sky-courier/video-316774fa3f00.webm">播放视频</a><br />
+      <sub>Wan 3.0 Prime · 参考生视频 · 20s</sub>
+    </td>
+    <td width="33%" valign="top"></td>
+  </tr>
+</table>
 
-```text
-完整 Prompt + 对应输出 + 原始来源 + 模型证据
+查看结构化目录：[`prompts/README.md`](./prompts/README.md) · 原始 JSON 数据：[`prompts/catalog.json`](./prompts/catalog.json) · 待复核研究线索：[`sources/candidates.json`](./sources/candidates.json)。
+
+## BeatAPI Wan 3.0 与 Wan 3.0 Prime API 快速接入
+
+Wan 3.0 与 Wan 3.0 Prime 均已在 BeatAPI 正式上线，通过统一的异步视频任务接口（`POST /v1/videos/tasks` → `GET /v1/tasks/{id}`）调用，支持 480p / 720p / 1080p 与 16:9、9:16、1:1、4:3、3:4 五种画幅：
+
+| 模型 | Model ID | 单次时长 | 支持输入模式 | 官网页面 | API 文档 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Wan 3.0** | `wan-3.0` | 2–30 秒 | 文生视频、首帧图/多图参考（≤10）、视频/音频参考（各 ≤5，与图片互斥） | [Wan 3.0 API](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) | [文档](https://docs.beatapi.io/api-reference/video-api/wan-3-0) |
+| **Wan 3.0 Prime** | `wan-3.0-prime` | 4–30 秒 | 文生视频、首帧图/多图参考（≤10）、视频/音频参考（各 ≤5，与图片互斥） | [Wan 3.0 Prime API](https://beatapi.io/zh/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) | [文档](https://docs.beatapi.io/api-reference/video-api/wan-3-0-prime) |
+
+最新按秒计费与分辨率阶梯见 [BeatAPI 官方价格页](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)。
+
+```bash
+# 1. 创建 Wan 3.0 / Wan 3.0 Prime 异步视频任务
+curl -X POST "https://api.beatapi.io/v1/videos/tasks" \
+  -H "Authorization: Bearer $BEATAPI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "wan-3.0-prime",
+    "prompt": "A slow orbital shot across a sunlit harbor pier at golden hour, warm 35mm film grain.",
+    "duration": 10,
+    "aspect_ratio": "16:9",
+    "resolution": "720p"
+  }'
+
+# 2. 轮询任务状态并读取 data.output.media
+curl "https://api.beatapi.io/v1/tasks/<task_id>" \
+  -H "Authorization: Bearer $BEATAPI_API_KEY"
 ```
 
-## 当前状态
+## 收录标准与证据边界
 
-- 仓库基础结构：已完成
-- 候选来源清单：已建立
-- 已核验 Prompt/输出组合：暂时为 0
-- Wan 3.0 官方发布证据：等待确认
-- BeatAPI 站内公开 Gallery：尚未发布
-
-首批线索保存在 [`sources/candidates.json`](./sources/candidates.json)。候选记录不等于正式收录案例。
-
-## 正式收录标准
-
-每条已核验案例必须包含：
-
-- 完整且可复用的 Prompt；
-- 能与 Prompt 对应的公开视频；
-- 明确的 Wan 3.0 模型证据；
-- 原始帖子、作者和 Prompt 来源 URL；
-- 生成模式、时长、画幅和参考素材职责；
-- 真实的核验状态与复核日期；
-- 任何拟转载媒体的权利说明。
-
-只有发布消息、转发 Demo，或者只有视频没有对应 Prompt 的内容，继续留在候选池，
-不会进入正式 Gallery。
-
-## 计划分类
-
-- 电影故事与多镜头叙事
-- 产品广告与品牌短片
-- 人物与参考素材驱动视频
-- 音乐、表演与对白
-- 动作、奇幻与视觉特效
-- Vlog、UGC 与社交短视频
-- Wan 3.0 与其他模型的同 Prompt 对比
-
-## 证据边界
-
-这是 BeatAPI 独立维护的编辑研究项目，与阿里巴巴、通义实验室和 Wan 团队没有隶属或
-官方合作关系。公开帖子不能单独证明模型身份，也不会自动转让版权或授予媒体转载权。
-
-正式收录前需要持续核对：
-
-- [Wan 官方 GitHub](https://github.com/Wan-Video)
-- [Wan 官方 X 账号](https://x.com/Alibaba_Wan)
-- [阿里云模型更新列表](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+- 每条正式案例均需具备完整可复用 Prompt、对应成片视频、明确模型版本（`wan-3.0` 或 `wan-3.0-prime`）以及可追溯来源；只有单条转发视频而缺少完整提示词的内容继续保留在 [`sources/candidates.json`](./sources/candidates.json)。
+- 本仓库由 BeatAPI 独立维护，与阿里巴巴、通义实验室及 Wan 团队无官方隶属关系。第三方提示词、视频与商标权利归各自权利人所有。
 
 ## 许可证
 
-BeatAPI 原创文档采用 CC BY 4.0；验证代码采用 MIT。第三方 Prompt、视频、截图、
-姓名、来源帖子和商标仍属于各自权利人。详见 [LICENSE.md](./LICENSE.md)。
+BeatAPI 原创文档采用 CC BY 4.0，脚本采用 MIT。详见 [LICENSE.md](./LICENSE.md)。

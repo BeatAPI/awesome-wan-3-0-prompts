@@ -1,97 +1,95 @@
 <p align="center">
-  <img src="./assets/readme-hero.webp" alt="Wan 3.0 Prompt Gallery by BeatAPI" width="100%" />
+  <a href="https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts">
+    <img src="./assets/readme-hero.webp" alt="Wan 3.0 & Wan 3.0 Prime Prompt Gallery by BeatAPI" width="100%" />
+  </a>
 </p>
 
 # Awesome Wan 3.0 Prompts
 
-A source-transparent research repository for Wan 3.0 video prompts, matching
-outputs, and creator attribution, maintained by
-[BeatAPI](https://beatapi.io).
+Verified prompt-and-video gallery for **Wan 3.0** (`wan-3.0`) and **Wan 3.0 Prime** (`wan-3.0-prime`) — covering 2–30s multi-beat storytelling, anime action choreography, image-to-video fashion/lifestyle edits, and reference-guided motion. Maintained by [BeatAPI](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts).
 
-**[中文说明](./README.zh-CN.md)** ·
-**[Contribute a candidate](https://github.com/BeatAPI/awesome-wan-3-0-prompts/issues/new?template=prompt.yml)**
+**[Use Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[Use Wan 3.0 Prime API](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://docs.beatapi.io/api-reference/video-api/wan-3-0)** · **[简体中文](./README.zh-CN.md)** · **[Contribute](https://github.com/BeatAPI/awesome-wan-3-0-prompts/issues/new?template=prompt.yml)**
 
-> [!IMPORTANT]
-> Wan 3.0 is still treated as a preview in this repository. As of August 5,
-> 2026, the official Wan GitHub organization and Alibaba Cloud model catalog do
-> not expose a Wan 3.0 release or model ID. Preview claims such as duration,
-> resolution, audio support, pricing, and open-weight availability remain
-> unverified until an official source confirms them.
+[Verified Gallery](#verified-video-prompt-gallery) · [API Quickstart](#beatapi-wan-30--wan-30-prime-api-quickstart) · [Acceptance Standard](#acceptance-standard--evidence-boundary)
 
-## Why this repository exists
+## Verified Video Prompt Gallery
 
-Early Wan 3.0 demos are already circulating on X, but most posts repeat a small
-number of videos without a complete prompt or official model evidence. This
-repository reserves a stable public location and defines the evidence standard
-before the gallery grows.
+All **5 verified entries** pair full unaltered prompts with BeatAPI CDN-hosted WebM video outputs and starting reference frames where applicable. Click any card to inspect the complete prompt and shot breakdown:
 
-The goal is to publish pairs that can be audited:
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./prompts/cases/five-shot-mountain-story.md"><img src="./assets/previews/five-shot-mountain-story.webp" alt="Five-shot mountain story" width="100%" /></a><br />
+      <strong><a href="./prompts/cases/five-shot-mountain-story.md">Five-shot mountain story</a></strong><br />
+      <a href="./prompts/cases/five-shot-mountain-story.md">Full prompt</a> · <a href="https://cdn.beatapi.io/model-pages/078db5fad159f6f67e984b18bd046fe587e84a99b68901510cf1f8aad36d0103.webm">Watch video</a><br />
+      <sub>Wan 3.0 · Text to Video · 30s</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./prompts/cases/knight-battle-above-cloud-sea.md"><img src="./assets/previews/knight-battle-above-cloud-sea.webp" alt="Knight battle above the cloud sea" width="100%" /></a><br />
+      <strong><a href="./prompts/cases/knight-battle-above-cloud-sea.md">Knight battle above the cloud sea</a></strong><br />
+      <a href="./prompts/cases/knight-battle-above-cloud-sea.md">Full prompt</a> · <a href="https://cdn.beatapi.io/model-pages/528453c13026676394e56a65b99c552c8161943b0eac1cee9d7ed39aa2ce23d3.webm">Watch video</a><br />
+      <sub>Wan 3.0 Prime · Text to Video · 30s</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./prompts/cases/fashion-sunlit-white-wall.md"><img src="./assets/previews/fashion-sunlit-white-wall.webp" alt="Fashion performance against a sunlit white wall" width="100%" /></a><br />
+      <strong><a href="./prompts/cases/fashion-sunlit-white-wall.md">Fashion performance against a sunlit white wall</a></strong><br />
+      <a href="./prompts/cases/fashion-sunlit-white-wall.md">Full prompt</a> · <a href="https://cdn.beatapi.io/model-pages/9b41fd9c0952359b4ad3fa2d62b64f8a869aa368819811d8794c4a93bb7256be.webm">Watch video</a><br />
+      <sub>Wan 3.0 Prime · Image to Video · 15s</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="./prompts/cases/harbor-portrait-walk.md"><img src="./assets/previews/harbor-portrait-walk.webp" alt="A portrait moves into a harbor walk" width="100%" /></a><br />
+      <strong><a href="./prompts/cases/harbor-portrait-walk.md">A portrait moves into a harbor walk</a></strong><br />
+      <a href="./prompts/cases/harbor-portrait-walk.md">Full prompt</a> · <a href="https://cdn.beatapi.io/model-pages/361f086ca7a5739d88c18a9027e105423d6c7adbc149ddcb7c735ada31bbc7b5.webm">Watch video</a><br />
+      <sub>Wan 3.0 Prime · Image to Video · 15s</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="./prompts/cases/sky-courier-glowing-canyon.md"><img src="./assets/previews/sky-courier-glowing-canyon.webp" alt="Sky courier above a glowing canyon" width="100%" /></a><br />
+      <strong><a href="./prompts/cases/sky-courier-glowing-canyon.md">Sky courier above a glowing canyon</a></strong><br />
+      <a href="./prompts/cases/sky-courier-glowing-canyon.md">Full prompt</a> · <a href="https://cdn.beatapi.io/prompt-gallery/wan-3-0/sky-courier/video-316774fa3f00.webm">Watch video</a><br />
+      <sub>Wan 3.0 Prime · Reference to Video · 20s</sub>
+    </td>
+    <td width="33%" valign="top"></td>
+  </tr>
+</table>
 
-```text
-complete prompt + matching output + original source + model evidence
+Browse the table index in [`prompts/README.md`](./prompts/README.md), machine-readable records in [`prompts/catalog.json`](./prompts/catalog.json), or unverified community leads in [`sources/candidates.json`](./sources/candidates.json).
+
+## BeatAPI Wan 3.0 & Wan 3.0 Prime API Quickstart
+
+Both **Wan 3.0** and **Wan 3.0 Prime** are live on BeatAPI via the unified asynchronous video task API (`POST /v1/videos/tasks` → `GET /v1/tasks/{id}`), supporting 480p, 720p, and 1080p across 16:9, 9:16, 1:1, 4:3, and 3:4 aspect ratios:
+
+| Model | Model ID | Duration | Supported Inputs | Model Page | API Docs |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Wan 3.0** | `wan-3.0` | 2–30s | Text-to-video, opening frame / up to 10 image refs, or up to 5 video + 5 audio refs (mutually exclusive with images) | [Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) | [Docs](https://docs.beatapi.io/api-reference/video-api/wan-3-0) |
+| **Wan 3.0 Prime** | `wan-3.0-prime` | 4–30s | Text-to-video, opening frame / up to 10 image refs, or up to 5 video + 5 audio refs (mutually exclusive with images) | [Wan 3.0 Prime API](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) | [Docs](https://docs.beatapi.io/api-reference/video-api/wan-3-0-prime) |
+
+Check live per-second rates by resolution on the [BeatAPI Pricing page](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts).
+
+```bash
+# 1. Create a Wan 3.0 or Wan 3.0 Prime async video task
+curl -X POST "https://api.beatapi.io/v1/videos/tasks" \
+  -H "Authorization: Bearer $BEATAPI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "wan-3.0-prime",
+    "prompt": "A slow orbital shot across a sunlit harbor pier at golden hour, warm 35mm film grain.",
+    "duration": 10,
+    "aspect_ratio": "16:9",
+    "resolution": "720p"
+  }'
+
+# 2. Poll until data.status is succeeded, then read data.output.media
+curl "https://api.beatapi.io/v1/tasks/<task_id>" \
+  -H "Authorization: Bearer $BEATAPI_API_KEY"
 ```
 
-## Current status
+## Acceptance Standard & Evidence Boundary
 
-- Repository scaffold: ready
-- Candidate-source ledger: open
-- Verified prompt/output pairs: none yet
-- Official Wan 3.0 release evidence: pending
-- Public BeatAPI gallery: not published yet
-
-See [`sources/candidates.json`](./sources/candidates.json) for the first source
-leads. Candidate records are not accepted gallery entries.
-
-## Acceptance standard
-
-A verified entry must include:
-
-- a complete, reusable prompt;
-- a public output video that maps to that prompt;
-- explicit Wan 3.0 model evidence;
-- the original post, author, and prompt-source URL;
-- generation mode, duration, aspect ratio, and reference roles;
-- an honest verification state and review date;
-- a rights note for any media proposed for republication.
-
-Announcements, reposted demos, or videos without a matching prompt remain in
-the candidate ledger instead of the verified gallery.
-
-## Planned collections
-
-- Cinematic stories and multi-shot scenes
-- Product commercials and brand films
-- Character and reference-driven video
-- Music, performance, and dialogue
-- Action, fantasy, and visual effects
-- Vlog, UGC, and social video
-- Wan 3.0 versus other-model comparisons
-
-## Repository layout
-
-```text
-assets/readme-hero.webp  repository cover
-prompts/                 accepted prompt entries, added after verification
-schema/prompt.schema.json
-sources/candidates.json  unverified leads for research
-.github/ISSUE_TEMPLATE/  structured contribution form
-scripts/validate.mjs     catalog and evidence-ledger checks
-```
-
-## Evidence boundary
-
-This is an independent BeatAPI editorial project. It is not affiliated with or
-endorsed by Alibaba, Tongyi Lab, or the Wan team. A public post does not prove
-model identity, transfer copyright, or grant media republication rights.
-
-Official surfaces to recheck before accepting entries:
-
-- [Wan on GitHub](https://github.com/Wan-Video)
-- [Wan on X](https://x.com/Alibaba_Wan)
-- [Alibaba Cloud model updates](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+- Every verified gallery entry includes a complete reusable prompt, a matching video output, explicit model identity (`wan-3.0` or `wan-3.0-prime`), generation mode, duration, aspect ratio, and rights notes. Unverified clips missing complete prompts stay in [`sources/candidates.json`](./sources/candidates.json).
+- This is an independent BeatAPI editorial project and is not affiliated with or endorsed by Alibaba, Tongyi Lab, or the Wan team. Third-party prompts, videos, and trademarks retain their original rights.
 
 ## License
 
-BeatAPI-authored documentation is licensed under CC BY 4.0. Validation code is
-licensed under MIT. Third-party prompts, videos, screenshots, names, source
-posts, and trademarks retain their original rights. See [LICENSE.md](./LICENSE.md).
+BeatAPI-authored documentation is licensed under CC BY 4.0. Validation and build scripts are licensed under MIT. See [LICENSE.md](./LICENSE.md).

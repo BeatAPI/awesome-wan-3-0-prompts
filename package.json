@@ -1,9 +1,10 @@
 {
   "name": "awesome-wan-3-0-prompts",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "node scripts/build-readme.mjs",
     "test": "node scripts/validate.mjs"
   }
 }
