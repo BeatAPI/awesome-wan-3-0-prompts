@@ -2,7 +2,7 @@
 
 > 从人物特写到海港漫步
 
-**[Back to Gallery](../../README.md)** · **[Watch Video (WebM)](https://cdn.beatapi.io/model-pages/361f086ca7a5739d88c18a9027e105423d6c7adbc149ddcb7c735ada31bbc7b5.webm)** · **[Run `wan-3.0-prime` on BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://docs.beatapi.io/api-reference/video-api/wan-3-0-prime)**
+**[Back to Gallery](../../README.md)** · **[Watch Video (WebM)](https://cdn.beatapi.io/model-pages/361f086ca7a5739d88c18a9027e105423d6c7adbc149ddcb7c735ada31bbc7b5.webm)** · **[Run `wan-3.0-prime` on BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime)**
 
 <a href="https://cdn.beatapi.io/model-pages/361f086ca7a5739d88c18a9027e105423d6c7adbc149ddcb7c735ada31bbc7b5.webm"><img src="../../assets/previews/harbor-portrait-walk.webp" alt="A portrait moves into a harbor walk" width="720" /></a>
 
@@ -71,4 +71,4 @@ She sits on the concrete edge, legs dangling, looking out at the water with a so
 
 ---
 
-Run `wan-3.0-prime` via [BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) · [API Reference](https://docs.beatapi.io/api-reference/video-api/wan-3-0-prime) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)
+Run `wan-3.0-prime` via [BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) · [API Reference](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)

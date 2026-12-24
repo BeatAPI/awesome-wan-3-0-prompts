@@ -2,7 +2,7 @@
 
 > 五镜头山地惊险叙事
 
-**[Back to Gallery](../../README.md)** · **[Watch Video (WebM)](https://cdn.beatapi.io/model-pages/078db5fad159f6f67e984b18bd046fe587e84a99b68901510cf1f8aad36d0103.webm)** · **[Run `wan-3.0` on BeatAPI](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://docs.beatapi.io/api-reference/video-api/wan-3-0)**
+**[Back to Gallery](../../README.md)** · **[Watch Video (WebM)](https://cdn.beatapi.io/model-pages/078db5fad159f6f67e984b18bd046fe587e84a99b68901510cf1f8aad36d0103.webm)** · **[Run `wan-3.0` on BeatAPI](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0)**
 
 <a href="https://cdn.beatapi.io/model-pages/078db5fad159f6f67e984b18bd046fe587e84a99b68901510cf1f8aad36d0103.webm"><img src="../../assets/previews/five-shot-mountain-story.webp" alt="Five-shot mountain story" width="720" /></a>
 
@@ -52,4 +52,4 @@ The woman reaches the station platform and jumps onto solid ground just as the d
 
 ---
 
-Run `wan-3.0` via [BeatAPI](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) · [API Reference](https://docs.beatapi.io/api-reference/video-api/wan-3-0) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)
+Run `wan-3.0` via [BeatAPI](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) · [API Reference](https://beatapi.io/docs/api-reference/video-api/wan-3-0) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)

@@ -70,8 +70,8 @@ function renderReadme(lang) {
   const wanUrl = cn ? `https://beatapi.io/zh/wan-3-0-api?${utm}` : `https://beatapi.io/wan-3-0-api?${utm}`;
   const primeUrl = cn ? `https://beatapi.io/zh/wan-3-0-prime-api?${utm}` : `https://beatapi.io/wan-3-0-prime-api?${utm}`;
   const pricingUrl = cn ? `https://beatapi.io/zh/pricing?${utm}` : `https://beatapi.io/pricing?${utm}`;
-  const wanDocs = 'https://docs.beatapi.io/api-reference/video-api/wan-3-0';
-  const primeDocs = 'https://docs.beatapi.io/api-reference/video-api/wan-3-0-prime';
+  const wanDocs = 'https://beatapi.io/docs/api-reference/video-api/wan-3-0';
+  const primeDocs = 'https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime';
 
   const grid = renderCardGrid(catalog.prompts, lang);
 
@@ -223,8 +223,8 @@ function renderCasePage(item) {
     ? `https://beatapi.io/wan-3-0-prime-api?${utm}`
     : `https://beatapi.io/wan-3-0-api?${utm}`;
   const apiDocs = isPrime
-    ? 'https://docs.beatapi.io/api-reference/video-api/wan-3-0-prime'
-    : 'https://docs.beatapi.io/api-reference/video-api/wan-3-0';
+    ? 'https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime'
+    : 'https://beatapi.io/docs/api-reference/video-api/wan-3-0';
   const relPreview = `../../${item.media.localPreview.replace(/^\.\//, '')}`;
   const refSection = item.media.localReferencePreview
     ? `\n## Reference Input Image\n\n<a href="${item.media.referenceImage}"><img src="../../${item.media.localReferencePreview.replace(/^\.\//, '')}" alt="${escHtml(item.title.en)} reference frame" width="640" /></a>\n\n- Direct reference image URL: [Open WebP](${item.media.referenceImage})\n`
