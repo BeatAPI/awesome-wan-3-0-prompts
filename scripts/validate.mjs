@@ -67,7 +67,6 @@ await access(new URL('../assets/readme-hero.webp', import.meta.url));
 // Strict hostname & BeatAPI route allowlist across all markdown and JSON files
 const allowedHosts = new Set([
   'beatapi.io',
-  'docs.beatapi.io',
   'cdn.beatapi.io',
   'api.beatapi.io',
   'github.com',
@@ -76,6 +75,8 @@ const allowedHosts = new Set([
   'www.alibabacloud.com',
 ]);
 const allowedBeatapiPaths = new Set([
+  '/docs/api-reference/video-api/wan-3-0',
+  '/docs/api-reference/video-api/wan-3-0-prime',
   '/wan-3-0-api',
   '/zh/wan-3-0-api',
   '/wan-3-0-prime-api',
