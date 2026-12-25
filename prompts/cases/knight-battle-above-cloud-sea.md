@@ -2,7 +2,7 @@
 
 > 云海上空的骑士战斗
 
-**[Back to Gallery](../../README.md)** · **[Watch Video (WebM)](https://cdn.beatapi.io/model-pages/528453c13026676394e56a65b99c552c8161943b0eac1cee9d7ed39aa2ce23d3.webm)** · **[Run `wan-3.0-prime` on BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime)**
+**[Back to Gallery](../../README.md)** · **[Watch Video (WebM)](https://cdn.beatapi.io/model-pages/528453c13026676394e56a65b99c552c8161943b0eac1cee9d7ed39aa2ce23d3.webm)** · **[Run `wan-3.0-prime` on BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime)**
 
 <a href="https://cdn.beatapi.io/model-pages/528453c13026676394e56a65b99c552c8161943b0eac1cee9d7ed39aa2ce23d3.webm"><img src="../../assets/previews/knight-battle-above-cloud-sea.webp" alt="Knight battle above the cloud sea" width="720" /></a>
 
@@ -43,4 +43,4 @@ Ultra-high-velocity anime action sequence, masterpiece quality. A tall woman kni
 
 ---
 
-Run `wan-3.0-prime` via [BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) · [API Reference](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)
+Run `wan-3.0-prime` via [BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts) · [API Reference](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)

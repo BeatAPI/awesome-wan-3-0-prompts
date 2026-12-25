@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const check = process.argv.includes('--check');
 const catalog = JSON.parse(readFileSync(join(root, 'prompts/catalog.json'), 'utf8'));
-const utm = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts';
+const utm = 'utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts';
 
 function escHtml(str) {
   return String(str)
