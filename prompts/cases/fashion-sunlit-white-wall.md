@@ -2,7 +2,7 @@
 
 > 白墙与阳光中的服装动态展示
 
-**[Back to Gallery](../../README.md)** · **[Watch Video (WebM)](https://cdn.beatapi.io/model-pages/9b41fd9c0952359b4ad3fa2d62b64f8a869aa368819811d8794c4a93bb7256be.webm)** · **[Run `wan-3.0-prime` on BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime)**
+**[Back to Gallery](../../README.md)** · **[Watch Video (WebM)](https://cdn.beatapi.io/model-pages/9b41fd9c0952359b4ad3fa2d62b64f8a869aa368819811d8794c4a93bb7256be.webm)** · **[Run `wan-3.0-prime` on BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime)**
 
 <a href="https://cdn.beatapi.io/model-pages/9b41fd9c0952359b4ad3fa2d62b64f8a869aa368819811d8794c4a93bb7256be.webm"><img src="../../assets/previews/fashion-sunlit-white-wall.webp" alt="Fashion performance against a sunlit white wall" width="720" /></a>
 
@@ -71,4 +71,4 @@ She lifts both arms slowly overhead and lets them rest against the curved wall b
 
 ---
 
-Run `wan-3.0-prime` via [BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) · [API Reference](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)
+Run `wan-3.0-prime` via [BeatAPI](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts) · [API Reference](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)

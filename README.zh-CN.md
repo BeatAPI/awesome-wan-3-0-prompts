@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts">
+  <a href="https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts">
     <img src="./assets/readme-hero.webp" alt="Wan 3.0 与 Wan 3.0 Prime 提示词画廊 — BeatAPI" width="100%" />
   </a>
 </p>
 
 # Awesome Wan 3.0 Prompts
 
-精选 **Wan 3.0**（`wan-3.0`）与 **Wan 3.0 Prime**（`wan-3.0-prime`）已核验视频提示词与真实成片画廊，涵盖 2–30 秒多镜头叙事、动作动画、首帧图生视频与参考素材引导，由 [BeatAPI](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) 持续维护。
+精选 **Wan 3.0**（`wan-3.0`）与 **Wan 3.0 Prime**（`wan-3.0-prime`）已核验视频提示词与真实成片画廊，涵盖 2–30 秒多镜头叙事、动作动画、首帧图生视频与参考素材引导，由 [BeatAPI](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts) 持续维护。
 
-**[使用 Wan 3.0 API](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[使用 Wan 3.0 Prime API](https://beatapi.io/zh/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[API 文档](https://beatapi.io/docs/api-reference/video-api/wan-3-0)** · **[English](./README.md)** · **[提交案例](https://github.com/BeatAPI/awesome-wan-3-0-prompts/issues/new?template=prompt.yml)**
+**[使用 Wan 3.0 API](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)** · **[使用 Wan 3.0 Prime API](https://beatapi.io/zh/wan-3-0-prime-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)** · **[API 文档](https://beatapi.io/docs/api-reference/video-api/wan-3-0)** · **[English](./README.md)** · **[提交案例](https://github.com/BeatAPI/awesome-wan-3-0-prompts/issues/new?template=prompt.yml)**
 
 [已核验画廊](#已核验视频提示词画廊) · [API 快速接入](#beatapi-wan-30-与-wan-30-prime-api-快速接入) · [收录标准](#收录标准与证据边界)
 
@@ -62,10 +62,10 @@ Wan 3.0 与 Wan 3.0 Prime 均已在 BeatAPI 正式上线，通过统一的异步
 
 | 模型 | Model ID | 单次时长 | 支持输入模式 | 官网页面 | API 文档 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Wan 3.0** | `wan-3.0` | 2–30 秒 | 文生视频、首帧图/多图参考（≤10）、视频/音频参考（各 ≤5，与图片互斥） | [Wan 3.0 API](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) | [文档](https://beatapi.io/docs/api-reference/video-api/wan-3-0) |
-| **Wan 3.0 Prime** | `wan-3.0-prime` | 4–30 秒 | 文生视频、首帧图/多图参考（≤10）、视频/音频参考（各 ≤5，与图片互斥） | [Wan 3.0 Prime API](https://beatapi.io/zh/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) | [文档](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime) |
+| **Wan 3.0** | `wan-3.0` | 2–30 秒 | 文生视频、首帧图/多图参考（≤10）、视频/音频参考（各 ≤5，与图片互斥） | [Wan 3.0 API](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts) | [文档](https://beatapi.io/docs/api-reference/video-api/wan-3-0) |
+| **Wan 3.0 Prime** | `wan-3.0-prime` | 4–30 秒 | 文生视频、首帧图/多图参考（≤10）、视频/音频参考（各 ≤5，与图片互斥） | [Wan 3.0 Prime API](https://beatapi.io/zh/wan-3-0-prime-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts) | [文档](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime) |
 
-最新按秒计费与分辨率阶梯见 [BeatAPI 官方价格页](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)。
+最新按秒计费与分辨率阶梯见 [BeatAPI 官方价格页](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)。
 
 ```bash
 # 1. 创建 Wan 3.0 / Wan 3.0 Prime 异步视频任务

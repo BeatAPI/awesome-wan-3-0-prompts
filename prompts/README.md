@@ -10,4 +10,4 @@ All 5 entries below are generated from [`catalog.json`](./catalog.json) with Bea
 | [A portrait moves into a harbor walk](./cases/harbor-portrait-walk.md) | `wan-3.0-prime` | image-to-video | 15s · 16:9 | [Watch WebM](https://cdn.beatapi.io/model-pages/361f086ca7a5739d88c18a9027e105423d6c7adbc149ddcb7c735ada31bbc7b5.webm) |
 | [Sky courier above a glowing canyon](./cases/sky-courier-glowing-canyon.md) | `wan-3.0-prime` | reference-to-video | 20s · 16:9 | [Watch WebM](https://cdn.beatapi.io/prompt-gallery/wan-3-0/sky-courier/video-316774fa3f00.webm) |
 
-[Back to main gallery](../README.md) · [Use Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) · [Use Wan 3.0 Prime API](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)
+[Back to main gallery](../README.md) · [Use Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts) · [Use Wan 3.0 Prime API](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)

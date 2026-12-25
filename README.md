@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts">
+  <a href="https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts">
     <img src="./assets/readme-hero.webp" alt="Wan 3.0 & Wan 3.0 Prime Prompt Gallery by BeatAPI" width="100%" />
   </a>
 </p>
 
 # Awesome Wan 3.0 Prompts
 
-Verified prompt-and-video gallery for **Wan 3.0** (`wan-3.0`) and **Wan 3.0 Prime** (`wan-3.0-prime`) — covering 2–30s multi-beat storytelling, anime action choreography, image-to-video fashion/lifestyle edits, and reference-guided motion. Maintained by [BeatAPI](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts).
+Verified prompt-and-video gallery for **Wan 3.0** (`wan-3.0`) and **Wan 3.0 Prime** (`wan-3.0-prime`) — covering 2–30s multi-beat storytelling, anime action choreography, image-to-video fashion/lifestyle edits, and reference-guided motion. Maintained by [BeatAPI](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts).
 
-**[Use Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[Use Wan 3.0 Prime API](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0)** · **[简体中文](./README.zh-CN.md)** · **[Contribute](https://github.com/BeatAPI/awesome-wan-3-0-prompts/issues/new?template=prompt.yml)**
+**[Use Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)** · **[Use Wan 3.0 Prime API](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts)** · **[API Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0)** · **[简体中文](./README.zh-CN.md)** · **[Contribute](https://github.com/BeatAPI/awesome-wan-3-0-prompts/issues/new?template=prompt.yml)**
 
 [Verified Gallery](#verified-video-prompt-gallery) · [API Quickstart](#beatapi-wan-30--wan-30-prime-api-quickstart) · [Acceptance Standard](#acceptance-standard--evidence-boundary)
 
@@ -62,10 +62,10 @@ Both **Wan 3.0** and **Wan 3.0 Prime** are live on BeatAPI via the unified async
 
 | Model | Model ID | Duration | Supported Inputs | Model Page | API Docs |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Wan 3.0** | `wan-3.0` | 2–30s | Text-to-video, opening frame / up to 10 image refs, or up to 5 video + 5 audio refs (mutually exclusive with images) | [Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) | [Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0) |
-| **Wan 3.0 Prime** | `wan-3.0-prime` | 4–30s | Text-to-video, opening frame / up to 10 image refs, or up to 5 video + 5 audio refs (mutually exclusive with images) | [Wan 3.0 Prime API](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts) | [Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime) |
+| **Wan 3.0** | `wan-3.0` | 2–30s | Text-to-video, opening frame / up to 10 image refs, or up to 5 video + 5 audio refs (mutually exclusive with images) | [Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts) | [Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0) |
+| **Wan 3.0 Prime** | `wan-3.0-prime` | 4–30s | Text-to-video, opening frame / up to 10 image refs, or up to 5 video + 5 audio refs (mutually exclusive with images) | [Wan 3.0 Prime API](https://beatapi.io/wan-3-0-prime-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts) | [Docs](https://beatapi.io/docs/api-reference/video-api/wan-3-0-prime) |
 
-Check live per-second rates by resolution on the [BeatAPI Pricing page](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3-0-prompts).
+Check live per-second rates by resolution on the [BeatAPI Pricing page](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-wan-3-0-prompts).
 
 ```bash
 # 1. Create a Wan 3.0 or Wan 3.0 Prime async video task
